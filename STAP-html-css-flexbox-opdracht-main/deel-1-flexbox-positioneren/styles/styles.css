@@ -1,0 +1,76 @@
+/* Deelopdracht 1 */
+.opdracht-1 ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-around;
+    align-items: center;
+}
+
+/* Deelopdracht 2 */
+.opdracht-2 ul {
+    display: flex;
+    flex-direction: row;
+}
+
+.opdracht-2 li {
+    flex-basis: 300px;
+}
+
+/* Deelopdracht 3 */
+.opdracht-3 ul {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.opdracht-3 li:first-child {
+    align-self: flex-start;
+}
+
+.opdracht-3 li:nth-child(2) {
+    align-self: center;
+}
+
+.opdracht-3 li:last-child {
+    align-self: flex-end;
+}
+
+/* Deelopdracht 4 */
+.opdracht-4 ul {
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Deelopdracht 5 */
+.opdracht-5 div {
+    display: flex;
+    justify-content: space-between;
+}
+
+.opdracht-5 div {
+    display: flex;
+    justify-content: space-between;
+}
+
+.opdracht-5 ul {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 150px; /* belangrijk */
+    border: 1px solid red;
+}
+
+.opdracht-5 ul:first-child {
+    align-items: flex-start;
+}
+
+.opdracht-5 ul:nth-child(2) {
+    align-items: center;
+}
+
+.opdracht-5 ul:last-child {
+    align-items: flex-end;
+}
